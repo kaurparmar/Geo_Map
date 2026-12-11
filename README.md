@@ -23,6 +23,7 @@ Frontend: HTML, CSS, JavaScript
 Mapping Library: Leaflet.js 
 
 Backend : PHP
+Database: MySQL
 
 
 🔹 Usage
